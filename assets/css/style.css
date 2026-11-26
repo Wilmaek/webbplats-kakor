@@ -1,0 +1,223 @@
+
+body {
+  font-family:
+  'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS',
+    sans-serif;
+    margin: 0;
+    padding: 10px;
+    figure {
+      margin: 0px;  /* Använder 0 för att jag vill att första bilden ska täcka hela skärmen */
+    }
+  /* ====================================
+Header 
+=====================================*/
+
+.headerbild {
+  width: 100%; /*använder 100% istället för px eftersom det finns olika storlekar på skärmar*/
+  height: auto;
+  display: block;
+  margin: 0 auto; 
+}
+
+.rubrik {
+  position: absolute; /* Används för att placera rubriken på bilden */
+  top: 290px;
+  left: 50%;
+  transform: translateX(-50%); /* används för att centrera rubriken*/
+  color: #928768;
+  font-size: 70px;      /* anger textens storlek */
+  text-align: center;
+}
+
+.navbar {
+justify-content: space-between;
+padding: 10px;
+border-bottom: 2px solid #928768; /* skapar en avgränsing med hjälp av en linje */
+align-items: center;
+}
+
+a {
+  color: #928768;
+  text-decoration: none;
+}
+a:hover {
+  color:#b0485e; /*förtydligar att det är en klickbar meny */
+}
+
+.navbar-links {
+display: flex;
+justify-content: center; /* centrerar menyn */
+gap: 30px;
+align-items: center;
+list-style: none;        /* tar bort punkter i listan*/
+font-size: 30px;
+}
+
+.navbar-linksandradelen{
+display: flex;
+justify-content: center; 
+gap: 30px;
+align-items: center;
+flex-wrap: wrap;              /* gör att menyn kan brytas ner till flera rader */
+list-style: none;        
+font-size: 30px;
+}
+
+.introduktion {
+  font-size: 20px;
+  color: #928768;
+  text-align: center;
+  padding: 20px;
+}
+
+/* ==================================
+main
+====================================*/ 
+.drommar {
+  padding: 40px 20px;
+  background-color: rgb(247, 237, 225);
+  align-items: center;
+  gap: 20px;
+  display: flex; /* gör att text och bild hamnar bredvid varandra iställer för under */
+  border-bottom: 2px solid #928768; 
+
+}
+.drommartext {
+  flex: 1;      /* används på text och bild för att de ska ta upp lika stor plats */
+  font-size: 20px;
+  color:#b0485e;
+  align-items: center;
+  padding: 20px;
+}
+.drommarbild {
+  flex: 1;
+  padding: 20px;
+  background-color: #928768;
+}
+
+.finskapinnar {
+  padding: 40px 20px;
+  background-color: rgb(247, 237, 225);
+  align-items: center;
+  gap: 20px;
+  display: flex; 
+  border-bottom: 2px solid #928768;
+  flex-direction: row-reverse; /* används för att byta plats på bild och text */
+}
+.finskapinnartext {
+  flex: 1;
+  font-size: 20px;
+  color:#b0485e;
+  align-items: center;
+  padding: 20px;
+}
+.finskapinnarbild {
+  flex: 1;
+  padding: 20px;
+  background-color: #928768;
+}
+
+.hallongrottor {
+  padding: 40px 20px;
+  background-color: rgb(247, 237, 225);
+  align-items: center;
+  gap: 20px;
+  display: flex; 
+  border-bottom: 2px solid #928768;
+}
+.hallongrottortext {
+  flex: 1;
+  font-size: 20px;
+  color:#b0485e;
+  align-items: center;
+  padding: 20px;
+}
+.hallongrottorbild {
+  flex: 1;
+  padding: 20px;
+  background-color: #928768;
+}
+.kolasnittar {
+  padding: 40px 20px;
+  background-color: rgb(247, 237, 225);
+  align-items: center;
+  gap: 20px;
+  display: flex;
+  border-bottom: 2px solid #928768;
+  flex-direction: row-reverse; 
+}
+.kolasnittartext {
+  flex: 1;
+  font-size: 20px;
+  color:#b0485e;
+  align-items: center;
+  padding: 20px;
+}
+.kolasnittarbild {
+  flex: 1;
+  padding: 20px;
+  background-color: #928768;
+}
+.schackrutor {
+  padding: 40px 20px;
+  background-color: rgb(247, 237, 225);
+  align-items: center;
+  gap: 20px;
+  display: flex;
+  border-bottom: 2px solid #928768;
+}
+.schackrutortext {
+  flex: 1;
+  font-size: 20px;
+  color:#b0485e;
+  align-items: center;
+  padding: 20px;
+}
+.schackrutorbild {
+  flex: 1;
+  padding: 20px;
+  background-color: #928768;
+}
+.kanelbullar {
+  padding: 40px 20px;
+  background-color: rgb(247, 237, 225);
+  align-items: center;
+  gap: 20px;
+  display: flex;
+  border-bottom: 2px solid #928768;
+  flex-direction: row-reverse; 
+}
+.kanelbullartext {
+  flex: 1;
+  font-size: 20px;
+  color:#b0485e;
+  align-items: center;
+  padding: 20px;
+}
+.kanelbullarbild {
+  flex: 1;
+  padding: 20px;
+  background-image: url("../images/massabullar.webp"); /* bild tagen av Wilma Ek samt använder .. som sökväg eftersom CSS mappen och images båda är under samma mapp*/ 
+  background-size: cover; /* gör att bilden täcker hela ytan */
+}
+
+.blabarspaj {
+  padding: 40px 20px;
+  background-color: rgb(247, 237, 225);
+  align-items: center;
+  gap: 20px;
+  display: flex;
+  border-bottom: 2px solid #928768;
+}
+.blabarspajtext {
+  flex: 1;
+  font-size: 20px;
+  color:#b0485e;
+  align-items: center;
+  padding: 20px;
+}
+.blabarspajbild {
+  flex: 1;
+  padding: 20px;
+  background-color: #928768;
+}
